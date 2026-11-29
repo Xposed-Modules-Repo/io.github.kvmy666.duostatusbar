@@ -80,6 +80,8 @@ Duo can show download progress from PHDP on the ring.
 Send a report from the app's **About** section. It includes your device details and the logs, which
 makes the problem much easier to find.
 
+Automatic diagnostic reports are on by default and can be turned off in Settings.
+
 ## Support
 
 If you like the app, you can support the developer:
