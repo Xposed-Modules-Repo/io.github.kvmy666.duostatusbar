@@ -22,7 +22,7 @@ icons hidden, sizes taken from the host clock, per-icon size and offset sliders,
 ## iOS 27 Status Bar
 
 <p align="center">
-  <img src="docs/media/ios-status-bar.png" width="360" alt="iOS 27 status bar mode">
+  <img src="https://cdn.jsdelivr.net/gh/kvmy666/duoStatusBar@main/docs/media/ios-status-bar.png" width="360" alt="iOS 27 status bar mode">
 </p>
 
 ## Requirements
@@ -58,9 +58,9 @@ The module is off until you turn it on. Nothing changes before that.
 
 | Default | Default · Invert center |
 |:---:|:---:|
-| <img src="docs/media/custom-default.png" width="160" alt="Default Duo design"> | <img src="docs/media/custom-default-invert.png" width="160" alt="Default Duo design with invert center"> |
+| <img src="https://cdn.jsdelivr.net/gh/kvmy666/duoStatusBar@main/docs/media/custom-default.png" width="160" alt="Default Duo design"> | <img src="https://cdn.jsdelivr.net/gh/kvmy666/duoStatusBar@main/docs/media/custom-default-invert.png" width="160" alt="Default Duo design with invert center"> |
 | **Two SIM** | **Two SIM · Invert center** |
-| <img src="docs/media/custom-dual.png" width="160" alt="Two SIM Duo design"> | <img src="docs/media/custom-dual-invert.png" width="160" alt="Two SIM Duo design with invert center"> |
+| <img src="https://cdn.jsdelivr.net/gh/kvmy666/duoStatusBar@main/docs/media/custom-dual.png" width="160" alt="Two SIM Duo design"> | <img src="https://cdn.jsdelivr.net/gh/kvmy666/duoStatusBar@main/docs/media/custom-dual-invert.png" width="160" alt="Two SIM Duo design with invert center"> |
 
 Changing the size needs a System UI restart. The app has a button for it.
 
